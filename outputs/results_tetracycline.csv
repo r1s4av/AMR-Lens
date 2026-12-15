@@ -1,0 +1,7 @@
+,random,unseen countries,unseen studies,later years
+Majority class,50.0,50.0,31.7,50.0
+Simple rule,97.9,97.9,93.9,97.4
+"Logistic Regression, relevant genes",98.0,97.3,94.1,97.6
+"Random Forest, relevant genes",98.0,97.7,94.1,97.6
+"Logistic Regression, all genes",97.8,97.2,92.0,
+"Random Forest, all genes",97.7,97.1,89.2,

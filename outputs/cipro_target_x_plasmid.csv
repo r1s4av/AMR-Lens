@@ -1,0 +1,7 @@
+target muts (2=2+),plasmid gene,susceptible,resistant,% resistant
+0,False,11037,149,1.3
+0,True,167,135,44.7
+1,False,1433,131,8.4
+1,True,6,40,87.0
+2,False,311,2658,89.5
+2,True,4,129,97.0

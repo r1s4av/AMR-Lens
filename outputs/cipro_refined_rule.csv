@@ -1,0 +1,13 @@
+subset,rule,n,bal acc %,sens %,spec %,FN,FP
+all isolates,A. main rule (any QUINOLONE gene),16200,90.3,95.4,85.2,149,1921
+all isolates,B. gyrA or parC mutation,16200,91.6,91.0,92.2,293,1009
+all isolates,"C. gyrA or parC mutation, or plasmid gene",16200,93.0,95.2,90.9,156,1179
+all isolates,D. gyrA AND parC mutation,16200,91.8,84.9,98.7,489,167
+without study 32929164,A. main rule (any QUINOLONE gene),15708,91.0,96.4,85.6,107,1830
+without study 32929164,B. gyrA or parC mutation,15708,92.4,92.1,92.7,236,925
+without study 32929164,"C. gyrA or parC mutation, or plasmid gene",15708,93.8,96.3,91.4,111,1095
+without study 32929164,D. gyrA AND parC mutation,15708,93.3,87.5,99.2,376,101
+later years only (newest 20%),A. main rule (any QUINOLONE gene),2111,88.2,96.8,79.6,17,322
+later years only (newest 20%),B. gyrA or parC mutation,2111,89.5,90.1,89.0,53,174
+later years only (newest 20%),"C. gyrA or parC mutation, or plasmid gene",2111,91.8,96.6,87.1,18,204
+later years only (newest 20%),D. gyrA AND parC mutation,2111,93.1,87.6,98.6,66,22

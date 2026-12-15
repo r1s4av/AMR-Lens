@@ -1,0 +1,25 @@
+drug,gene,RF importance,n with gene,% R overall,% R | gene + rel gene,"% R | gene, NO rel gene",n (no rel gene),base % R (no rel gene)
+tetracycline,aph(3'')-Ib,0.0614,2078,84.1,98.6,8.1,333,1.9
+tetracycline,aph(6)-Id,0.0588,2061,84.4,98.7,8.0,326,1.9
+tetracycline,sul2,0.0406,2238,73.2,97.9,4.2,589,1.9
+tetracycline,aph(3')-Ia,0.0251,567,93.3,99.0,23.3,43,1.9
+tetracycline,sul1,0.0227,1637,69.3,97.4,3.9,491,1.9
+tetracycline,blaTEM-1,0.02,1954,64.1,97.5,4.6,703,1.9
+tetracycline,floR,0.0173,430,95.6,98.8,50.0,28,1.9
+tetracycline,aac(3)-VIa,0.0082,603,62.2,98.4,3.5,230,1.9
+gentamicin,sul1,0.069,3488,39.8,96.6,3.3,2124,1.0
+gentamicin,tet(A),0.02,3643,29.0,96.0,1.7,2589,1.0
+gentamicin,blaTEM-1,0.0195,4683,21.2,96.0,1.4,3704,1.0
+gentamicin,sul2,0.0181,4498,24.3,96.0,1.6,3416,1.0
+gentamicin,mph(A),0.0168,2146,35.8,95.7,2.6,1380,1.0
+gentamicin,aadA5,0.0164,1826,35.9,96.1,1.8,1165,1.0
+gentamicin,gyrA_S83L,0.0162,3602,30.0,95.9,2.2,2532,1.0
+gentamicin,blaCTX-M-15,0.0159,1209,39.1,96.4,3.1,742,1.0
+ciprofloxacin,blaCTX-M-15,0.0482,1212,85.6,89.0,8.0,50,1.3
+ciprofloxacin,mph(A),0.0456,2226,68.6,80.9,2.6,349,1.3
+ciprofloxacin,aadA5,0.0284,1867,65.9,83.5,1.7,402,1.3
+ciprofloxacin,dfrA17,0.0253,1359,73.1,85.0,3.1,196,1.3
+ciprofloxacin,ptsI_V25I,0.0231,1741,68.7,70.9,0.0,54,1.3
+ciprofloxacin,uhpT_E350Q,0.0208,3764,45.2,66.3,1.6,1228,1.3
+ciprofloxacin,aac(3)-IIe,0.0161,493,88.4,91.5,15.0,20,1.3
+ciprofloxacin,tet(A),0.0116,3662,40.3,76.1,1.4,1754,1.3
